@@ -1,0 +1,136 @@
+/* Import soft handwritten + clean font */
+@import url("https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Inter:wght@300;400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f7f7fb;
+  min-height: 100vh;
+
+  /* pastel doodle background vibes */
+  background-image:
+    radial-gradient(circle at 20% 20%, #e8e6ff 0%, transparent 25%),
+    radial-gradient(circle at 80% 30%, #ffe9e3 0%, transparent 25%),
+    radial-gradient(circle at 40% 80%, #e5fff3 0%, transparent 25%);
+}
+
+/* center everything */
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* Main Card */
+#root > div {
+  text-align: center;
+}
+
+/* Card container */
+#root > div > h1,
+#root > div > h2,
+#root > div > h4,
+#root > div > button {
+  position: relative;
+  z-index: 2;
+}
+
+#root > div {
+  background: white;
+  padding: 50px 60px;
+  border-radius: 28px;
+  width: 600px;
+  max-width: 90%;
+  box-shadow:
+    0 10px 30px rgba(80, 70, 200, 0.15),
+    0 2px 6px rgba(0, 0, 0, 0.05);
+  border: 2px solid #ecebff;
+  transition: 0.3s;
+}
+
+/* Fun subtle hover */
+#root > div:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 16px 40px rgba(80, 70, 200, 0.2),
+    0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+h1 {
+  font-family: "Patrick Hand", cursive;
+  font-size: 42px;
+  color: #4b4bb7;
+  margin-bottom: 30px;
+}
+
+/* Quote text */
+h2 {
+  font-size: 26px;
+  font-weight: 500;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  min-height: 90px;
+}
+
+/* Author */
+h4 {
+  font-family: "Patrick Hand", cursive;
+  font-size: 22px;
+  color: #7a7abf;
+  margin-bottom: 35px;
+}
+
+/* Button */
+button {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.25s ease;
+  box-shadow: 0 8px 18px rgba(108, 99, 255, 0.35);
+}
+
+/* Button hover */
+button:hover {
+  background: #5a52e0;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(108, 99, 255, 0.45);
+}
+
+/* Button click */
+button:active {
+  transform: scale(0.96);
+  box-shadow: 0 5px 12px rgba(108, 99, 255, 0.3);
+}
+
+/* Loading animation for quote text */
+h2:empty::after {
+  content: "Loading...";
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.2;
+  }
+}

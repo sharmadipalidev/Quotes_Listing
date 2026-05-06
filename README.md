@@ -1,16 +1,82 @@
-# React + Vite
+# Random Quote Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application that fetches and displays random quotes from a free API. Built with Vite for fast development and modern React features.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Fetches quotes from a public API
+- Displays random inspirational quotes with author attribution
+- Simple, clean interface
+- "Next Quote" button to load new quotes
+- Responsive design
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19** - Modern React with hooks
+- **Vite** - Fast build tool and development server
+- **ESLint** - Code linting and formatting
+- **FreeAPI** - Public quotes API (https://api.freeapi.app)
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   ```bash
+   git clone <repository-url>
+   cd quotes-listing
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open your browser and navigate to `http://localhost:5173`
+
+## Usage
+
+- The app loads a random quote on startup
+- Click the "Next Quote" button to fetch and display a new quote
+- Quotes are fetched from the FreeAPI quotes endpoint
+
+## API
+
+This app uses the [FreeAPI Quotes API](https://api.freeapi.app/api/v1/public/quotes) which provides a collection of inspirational quotes.
+
+## Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## Project Structure
+
+```
+quotes-listing/
+├── public/
+├── src/
+│   ├── App.jsx          # Main application component
+│   ├── App.css          # Application styles
+│   ├── index.css        # Global styles
+│   └── main.jsx         # Application entry point
+├── package.json
+├── vite.config.js
+├── eslint.config.js
+└── README.md
+```
+
+## Contributing
+
+Feel free to submit issues and enhancement requests!
+
+## License
+
+This project is for educational purposes.
